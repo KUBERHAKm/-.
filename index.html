@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Золотые руки: Цифровая Империя Трио</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            background: linear-gradient(-45deg, #0a0a0a, #1a0f2e, #0a1a1a, #000000);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: clamp(20px, 5vw, 50px);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            margin-bottom: 30px;
+        }
+
+        .header { text-align: center; margin-bottom: 50px; }
+        .main-icon { font-size: 4rem; filter: drop-shadow(0 0 10px #bb86fc); display: block; margin-bottom: 10px; }
+        
+        h1 {
+            color: #ffffff;
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            background: linear-gradient(to right, #bb86fc, #03dac6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle { color: #03dac6; font-size: 1.2rem; letter-spacing: 2px; margin-top: 5px; }
+
+        .chapter { margin-bottom: 40px; }
+        .chapter-header { display: flex; align-items: center; margin-bottom: 15px; border-bottom: 1px solid rgba(3, 218, 198, 0.2); padding-bottom: 10px; }
+        .chapter-icon { font-size: 2rem; margin-right: 15px; }
+        
+        h2 { color: #bb86fc; font-size: 1.8rem; }
+        p { line-height: 1.9; font-size: 1.1rem; text-align: justify; color: rgba(224, 224, 224, 0.9); margin-bottom: 15px; }
+        
+        .highlight { color: #ffffff; font-weight: 600; background: rgba(187, 134, 252, 0.1); padding: 2px 5px; border-radius: 4px; }
+
+        .stats-box {
+            background: linear-gradient(135deg, rgba(187, 134, 252, 0.1), rgba(3, 218, 198, 0.1));
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 60px;
+            text-align: center;
+            border: 1px solid rgba(3, 218, 198, 0.3);
+        }
+
+        .final-word { margin-top: 20px; font-weight: 800; font-size: 1.5rem; color: #03dac6; text-transform: uppercase; letter-spacing: 3px; }
+
+        footer { text-align: center; font-size: 0.9rem; color: rgba(224, 224, 224, 0.5); padding: 20px 0; width: 100%; border-top: 1px solid rgba(255, 255, 255, 0.05); }
+
+        @media (max-width: 600px) {
+            .main-container { padding: 20px; border-radius: 15px; }
+            h2 { font-size: 1.5rem; }
+            .chapter-header { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <span class="main-icon">🛸</span>
+            <h1>Золотые руки</h1>
+            <div class="subtitle">Цифровая Империя Трио</div>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <span class="chapter-icon">🌑</span>
+                <h2>Глава 1: Холодное начало</h2>
+            </div>
+            <p>В одном старом доме жила бедная семья: мать Джессика и трое детей — Джейсон, Феликс и маленькая Эвелин. Денег не было совсем, а отец давно бросил их, забрав последние сбережения. Когда платить по долгам стало нечем, семью выселили на улицу. Оказавшись на холоде, <span class="highlight">без еды и крова</span>, они бродили по улицам, пока Феликс не нашел огромную картонную коробку. В тихом уголке, спрятавшись от людей, они укрылись в ней, дрожа от холода и прислушиваясь к плачу матери и сестры.</p>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <span class="chapter-icon">🍎</span>
+                <h2>Глава 2: Первые шаги к спасению</h2>
+            </div>
+            <p>На следующее утро братья решили, что так жить нельзя. Джейсон и Феликс отправились искать выход. Найдя в мусоре <span class="highlight">два грязных яблока</span>, они вымыли их в речке до кристальной чистоты и умудрились продать прохожему за <span class="highlight">2 доллара</span>. Затем они нашли куски арматуры, отмыли их, выпросили у доброго строителя еще немного материала и смастерили клетку для хомяка. Её купил мальчик за 50 долларов. Так у семьи появились первые 52 доллара — надежда на жизнь.</p>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <span class="chapter-icon">🔨</span>
+                <h2>Глава 3: Своя крыша над головой</h2>
+            </div>
+            <p>Братья купили еду, подушки и одеяла, чтобы согреть маму и Эвелин. Но 10 долларов они отложили как инструмент для будущего. На эти деньги они купили гвозди и молоток. Собирая ненужные доски у строителей, парни построили будку для собаки и продали её за 60 долларов. Поняв, что их <span class="highlight">«золотые руки»</span> могут больше, они начали масштабную стройку. В тихом углу города за несколько дней они возвели небольшой однокомнатный домик. У них больше не было долгов, зато была своя крыша над головой.</p>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <span class="chapter-icon">💻</span>
+                <h2>Глава 4: От стройки к технологиям</h2>
+            </div>
+            <p>Шло время. В 15 лет Джейсон и Феликс устроились на работу. Месяц упорного труда принес им 200 долларов, на которые они расширили дом и купили мебель. Мама тоже нашла работу с зарплатой в 30 000 рублей. В доме появились компьютеры и телефоны. <span class="highlight">Братья начали изучать программирование</span>. Они создали свою площадку для продажи цифровых товаров (по типу Playerok) и начали продавать собственные мини-игры по 10–20 долларов. Маленькая Эвелин тоже включилась в дело: она следила за порядком в доме, пока братья создавали свою IT-империю.</p>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <span class="chapter-icon">🚀</span>
+                <h2>Глава 5: Битва за онлайн</h2>
+            </div>
+            <p>Их приложение начало стремительно расти. Сначала 300 человек, потом 6 000, и вот уже 20 000 пользователей. Эвелин выросла и стала менеджером и дизайнером проекта, взяв на себя экономику. Семья построила огромный особняк и собственный офис, наняв 15 сотрудников. Когда <span class="highlight">онлайн достиг 1,5 миллионов</span>, появились серьезные конкуренты. Началась долгая битва за рынок. Падения сменялись взлетами, но, наняв лучших программистов и доработав сервис, трио одержало победу, перегнав всех соперников.</p>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <span class="chapter-icon">🌌</span>
+                <h2>Глава 6: Империя и наследие</h2>
+            </div>
+            <p>Бизнес вышел на невероятный уровень. Трио запустило собственный AI-проект, который позже продали за миллион рублей. Доход вырос до <span class="highlight">50 000 долларов в месяц</span>, а онлайн перевалил за <span class="highlight">60 миллионов пользователей</span>. Джейсон, Феликс и Эвелин создали свои семьи и купили отдельные дома, обеспечив матери безбедную старость. Спустя годы, будучи успешными магнатами, они собирались вместе и рассказывали своим детям историю о той самой картонной коробке и о том, что никогда нельзя сдаваться.</p>
+        </div>
+
+        <div class="stats-box">
+            <p>К концу проекта им стало по 30 лет. А Эвелин стало уже 28 лет. Их маме стало 64.</p>
+            <div class="final-word">Конец Империи.</div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Лев Production. Опубликовано через GitHub Pages.
+    </footer>
+</body>
+                                                                                                                                                                                                                                                                                                                                              </html>
